@@ -1,0 +1,11 @@
+body {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+canvas {
+    border: 3px solid #444;
+    image-rendering: pixelated;
+}
